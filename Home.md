@@ -1,2 +1,2 @@
-Welcome to the mmap-modules wiki!
-Här samlar vi allmän information om kartverktyget.
+## mMap-modules wiki!
+* Här samlar vi allmän information om moduler i kartverktyget.
