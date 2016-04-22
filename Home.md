@@ -1,2 +1,10 @@
 # mMap- Kartverkyget wiki!
-* Här samlar vi allmän information om moduler i kartverktyget.
+
+**Malmö stad: Stadsbyggnadskontoret, Gatukontoret, Miljöförvaltningen, Fastighetskontoret och Serviceförvaltningen arbetar med att ta fram ett gemensamt webbkarteverktyg som baseras på Cartesia Spatial Map.**
+
+
+### Länkar
+* [Länksamling](http://kartor.malmo.se/mmap)
+
+
+
