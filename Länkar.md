@@ -1,1 +1,1 @@
-[Länsamling](http://kartor.malmo.se/mmap)
+[Länksamling](http://kartor.malmo.se/mmap)
