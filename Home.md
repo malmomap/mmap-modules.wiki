@@ -9,7 +9,7 @@
 * [Visa...] (https://github.com/malmomap/mmap-modules/wiki/Projektgrupp,-Kartvektyget)
 
 ### Länkar
-* [Länksamling](http://kartor.malmo.se/mmap)
+* [Länksamling](https://github.com/malmomap/mmap-modules/wiki/L%C3%A4nkar)
 
 
 ### Metodik (Scrum)
