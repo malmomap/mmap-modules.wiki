@@ -16,7 +16,6 @@ Vi ska bygga en bas-webbkarta med Malmöutseende. I detta ingår att få en snyg
 
 Första september ska vi ha en bra baskarta som är väl genomtänkt och testad. Först då låter vi de fem förvaltningarna använda denna baskarta som bas för att bygga sina förvaltningsspecifika webbkartor. En administratör per förvaltning behövs för detta. Införandegruppen har i maj-juni installerat de servrar och programvaror som behövs för webbkartorna.
 
-Här visa tidplan för steg 1 (baskarta).
 
 
 
