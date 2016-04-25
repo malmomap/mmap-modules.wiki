@@ -1,9 +1,32 @@
-mMap
+### mMap
 * [Ulfs CSM test] (http://mmaptest.sbkmalmo.local:8080/spatialmap?)
+  
+***
 
-Malmö
+
+### Malmö
 * [GK.Malmö CSM] (http://webgis.gkmalmo.local/spatialmap)
 * [FK-Kartan] (http://fkmap.malmo.se/fkkartan/)
 * [PB-atlas] (http://komin.malmo.se/pbatlas)
 * [Atlas malmo.se] (http://www.malmo.se/karta)
 
+
+***
+
+### Demos
+<http://kartan.linkoping.se/>
+
+<http://karta.stenungsund.se/cbkort?>
+
+http://karta.lidingo.se/cbkort?
+
+http://kartor.kungalv.se/spatialmap?
+
+http://falkenberg.csm01.cartesia.se/cbkort?
+
+http://karta.molndal.se/spatialmap?
+
+http://karta.upplands-bro.se/spatialmap?
+
+http://310da.demo.spatialsuite.com/spatialmap?
+http://310sv.demo.spatialsuite.com/spatialmap
