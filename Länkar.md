@@ -35,7 +35,7 @@
 * <http://data.kk.dk>  
 
 
- ### Övrigt
+### Övrigt
 * <http://www.cartesia.se/produkter/spatial/csm/>
 * <http://spatialsuite.dk/>
 
