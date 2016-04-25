@@ -18,15 +18,25 @@
 
 <http://karta.stenungsund.se/cbkort?>
 
-http://karta.lidingo.se/cbkort?
+<http://karta.lidingo.se/cbkort?>
 
-http://kartor.kungalv.se/spatialmap?
+<http://kartor.kungalv.se/spatialmap?>
 
-http://falkenberg.csm01.cartesia.se/cbkort?
+<http://falkenberg.csm01.cartesia.se/cbkort?>
 
-http://karta.molndal.se/spatialmap?
+<http://karta.molndal.se/spatialmap?>
 
-http://karta.upplands-bro.se/spatialmap?
+<http://karta.upplands-bro.se/spatialmap?>
 
-http://310da.demo.spatialsuite.com/spatialmap?
-http://310sv.demo.spatialsuite.com/spatialmap
+<http://310da.demo.spatialsuite.com/spatialmap?>
+
+<http://310sv.demo.spatialsuite.com/spatialmap>
+
+
+### Link till Danska kommuner som använder SpatialMap
+<http://dk.nunagis.gl/>
+<http://kort.albertslund.dk/spatialmap?>
+<http://kort.ikast-brande.dk/spatialmap?>
+Alla kommuner -> <http://www.spatialsuite.dk/referencer.aspx>
+CKAN <http://data.kk.dk>
+
