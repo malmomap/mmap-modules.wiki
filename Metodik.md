@@ -14,5 +14,7 @@ I förberedelsefasen inför en Sprint träffas hela projektgruppen. En Sprint g�
 
 När sprinten är klar träffas hela projektgruppen för att gå igenom de verktyg som tagits fram. Man förbereder även nästa sprint och tar verktyg från Product backlog, nya verktyg som tillkommit och verktyg som inte blivit klara i föregående sprint. 
 
+Utvecklingsgruppen arbetar självständigt undert pågående sprint men stämmer av ed produktägare ca en gån i veckan.
+
 ### Arbetssätt TICKETS 
 Då en sprint planeras tilldelas en person i utvecklingsgruppen en eller flera tickets. Personen blir då ansvarig för att de ticket hen blivit ansvarig för görs. Om personen inte anser sig vara rätt person måsta hen tilldela ticketen till en  annan person i utvecklingsgruppen.   
