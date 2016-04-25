@@ -17,4 +17,4 @@ När sprinten är klar träffas hela projektgruppen för att gå igenom de verkt
 Utvecklingsgruppen arbetar självständigt undert pågående sprint men stämmer av med produktägare ca en gån i veckan.
 
 ### Arbetssätt TICKETS 
-Då en sprint planeras tilldelas en person i utvecklingsgruppen en eller flera tickets. Personen blir då ansvarig för att de ticket hen blivit ansvarig för görs. Om personen inte anser sig vara rätt person måsta hen tilldela ticketen till en  annan person i utvecklingsgruppen.   
+Då en sprint planeras tilldelas en person i utvecklingsgruppen en eller flera tickets. Personen blir då ansvarig för att de ticket hen blivit ansvarig för görs. Om personen inte anser sig vara rätt person ska hen tilldela ticketen till en  bättre lämpad person i utvecklingsgruppen.   
