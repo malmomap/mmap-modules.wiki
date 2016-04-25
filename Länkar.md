@@ -13,7 +13,7 @@
 
 ***
 
-### Demos sveriga
+### Demos Sverige
 * <http://kartan.linkoping.se/>  
 * <http://karta.stenungsund.se/cbkort?>  
 * <http://karta.lidingo.se/cbkort?>  
