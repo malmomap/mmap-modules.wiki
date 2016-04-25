@@ -9,3 +9,5 @@
 * [Länksamling](http://kartor.malmo.se/mmap)
 
 
+### Riktlinjer
+* [Webläsare (ej IE7,8)](http://www.malmo.se/wag)
