@@ -4,6 +4,8 @@
 
 **Malmö stad: Stadsbyggnadskontoret, Gatukontoret, Miljöförvaltningen, Fastighetskontoret och Serviceförvaltningen arbetar med att ta fram ett gemensamt webbkarteverktyg som baseras på Cartesia Spatial Map.**
 
+[Projektöversikt] (https://projektsmart.malmo.se/Login/Login.aspx?ReturnUrl=%2f)
+
 ###Tidplan:
 * [Visa...] (https://github.com/malmomap/mmap-modules/wiki/Tidplan)  
 
