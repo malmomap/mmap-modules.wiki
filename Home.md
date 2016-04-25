@@ -1,6 +1,11 @@
 # mMap- Kartverkyget wiki!
 
+
+
 **Malmö stad: Stadsbyggnadskontoret, Gatukontoret, Miljöförvaltningen, Fastighetskontoret och Serviceförvaltningen arbetar med att ta fram ett gemensamt webbkarteverktyg som baseras på Cartesia Spatial Map.**
+
+###Tidplan:
+* [Visa...] (https://github.com/malmomap/mmap-modules/wiki/Tidplan)  
 
 ### Möten
 * 2016-04-28 kl 13.00-14.30 Startmöte, Rum 2025-SBK [Dagordning] (https://github.com/malmomap/mmap-modules/wiki/Dagordning-160428-Startm%C3%B6te)
