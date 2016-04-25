@@ -19,7 +19,7 @@
 ### Utvecklargrupp
 * Johan Lahti (Ansvarig utveckling)
 * Peter Ahlström (Ansvarig testning)
-* Raymond Timlin 
+* Raymond Timlin (Ansvarig sökfunktion)
 * Mozafar Veysipanah  
 
 ### Administratör och ansvarig för respektive förvaltnings webbkartor i CSM:
