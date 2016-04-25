@@ -1,7 +1,7 @@
 Kartverktyget är ett delprojekt i mMap. Mer information om mMap hittar du på:
 <https://projektsmart.malmo.se/Views/ProjectPlace/Members/Main.aspx?ProjectID=28311948>
 
-Delprojektledare: Ulf Minör ulf.minor@malmo.se SBK
+Projektledare i kartverktyget: Ulf Minör ulf.minor@malmo.se SBK
 
 Projektgrupp: 
 * Johan Lahti  johan.lahti@malmo.se SBK
