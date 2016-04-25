@@ -4,5 +4,8 @@ Vi arbetar med Scrum som metodik för systemutveckling. I arbetet med Kartverkty
 
 
 De moduler och verktyg som ska utvecklas läggs i Product backlog. 
-Projektkledare (Produktägare) prioriterar i vilken ordning de verktyg som finns i product backlog utvecklas.Utveckling kan ske av egna utvecklare eller konsult. 
+Projektledare (Produktägare) prioriterar i vilken ordning de verktyg som finns i product backlog utvecklas. Utveckling kan ske av egna utvecklare eller konsult. De issues (tickets) som ska utvecklas av konsult läggs i "Beställningar Konsult" och de som egan utvecklare ska göra läggs i kommande "Sprint".  
+
+I förberedelse fasen inför en Sprint träffa hela Projektgruppen. En Sprint görs 2-4 veckor lång. Under sprinten träffar Produktägare Utvecklingsteamet 1 gång per vecka. Utvecklingsteamet träffas dagligen i kort möte för att stämma av hur arbetat fortlöper. Under sprintarna ska utvecklarna ha avsatt tid så att man kan fokusera på arbetetmed mMap och inte störas av annat arbete. 
+
 
