@@ -1,10 +1,8 @@
 ***
 
-Förvaltningsspecifika webbkartor ska vara klara att användas i januari 2017. Se tidplan på Projektsmart.
+Förvaltningsspecifika webbkartor ska vara klara att användas i januari 2017. [Se tidplan för alla delprojekt på Projektsmart] (https://projektsmart.malmo.se/Views/ProjectPlace/Start/Main.aspx?ProjectID=28311948) 
 
-[Tidplan-hela-mMap](https://projektsmart.malmo.se/Views/ProjectPlace/Start/Main.aspx?ProjectID=28311948) 
-
-  
+*** 
 
 Kartverktyget arbetar i två huvudsteg:  
 1. Ta fram en stabil, snygg lättanvänd **baskarta** (mars-september) [**Tidplan-baskarta**](http://kartor.malmo.se/mmap/bilder/gant_baskarta_160425.PNG)  
