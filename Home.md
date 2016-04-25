@@ -2,7 +2,7 @@
 
 
 
-**Malmö stad: Stadsbyggnadskontoret, Gatukontoret, Miljöförvaltningen, Fastighetskontoret och Serviceförvaltningen arbetar med att ta fram ett gemensamt webbkarteverktyg som baseras på Cartesia Spatial Map.**  
+Malmö stad: Stadsbyggnadskontoret, Gatukontoret, Miljöförvaltningen, Fastighetskontoret och Serviceförvaltningen arbetar med att ta fram ett gemensamt webbkarteverktyg som baseras på Cartesia Spatial Map.
 
 Här visas delprojekt Kartverktyget men läs här om hela mMaps [Projektbeskrivning] (https://projektsmart.malmo.se/Login/Login.aspx?ReturnUrl=%2f)
 
