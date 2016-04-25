@@ -17,20 +17,17 @@
 
 
 ### Utvecklargrupp:
-* **Johan Lahti**  (Ansvarig)
-* Peter Ahlström 
+* Johan Lahti (Ansvarig utveckling)
+* Peter Ahlström (Ansvarig testning)
 * Raymond Timlin 
 * Mozafar Veysipanah  
 
-### Anvarig för Testning
-* **Peter Ahlström**
-
-### Ansvarig för respektive förvaltnings webbkarta (administratör):
+### Administratör och ansvarig för respektive förvaltnings webbkarta:
 * Ulf Minör SBK 
-* Raymond Timlin Raymond.Timlin@malmo.se GK
-* Ann-Charlotte Malmros Ann-Charlotte.Malmros@malmo.se FK 
-* Allan Dajotoy Allan.Dajotoy@malmo.se MF
-* Gert Liljeroth gert.liljeroth@malmo.se SF
+* Raymond Timlin GK
+* Ann-Charlotte Malmros FK 
+* Allan Dajotoy MF
+* Gert Liljeroth SF
 
  
 
