@@ -13,13 +13,12 @@
 ###Projektgrupp:
 * [Visa...] (https://github.com/malmomap/mmap-modules/wiki/Projektgrupp,-Kartvektyget)
 
-### Länkar
-* [Länksamling](https://github.com/malmomap/mmap-modules/wiki/L%C3%A4nkar)
-
-
 ### Metodik (Scrum)
 * [Läs mer...] (https://github.com/malmomap/mmap-modules/wiki/Metodik)
 
 ### Riktlinjer
-* [Webläsare (ej IE7,8)](http://www.malmo.se/wag)
+* [Webläsare (ej IE7,8)](http://www.malmo.se/wag)  
+
+### Länkar
+* [Länksamling](https://github.com/malmomap/mmap-modules/wiki/L%C3%A4nkar)
 
