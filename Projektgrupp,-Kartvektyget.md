@@ -1,10 +1,9 @@
-Kartverktyget är ett delprojekt i mMap. Mer information om mMap hittar du på:
+**Kartverktyget är ett delprojekt i mMap. Mer information om mMap hittar du på:**
 <https://projektsmart.malmo.se/Views/ProjectPlace/Members/Main.aspx?ProjectID=28311948>
 
-Projektledare i kartverktyget: 
-* Ulf Minör ulf.minor@malmo.se SBK
 
-Hela projektgruppen i kartverktyget: 
+  
+### Projektgrupp, kartverktyget: 
 * Ulf Minör ulf.minor@malmo.se SBK
 * Johan Lahti  johan.lahti@malmo.se SBK
 * Peter Ahlström Peter.Ahlstrom@malmo.se SBK
@@ -14,16 +13,20 @@ Hela projektgruppen i kartverktyget:
 * Allan Dajotoy Allan.Dajotoy@malmo.se MF
 * Gert Liljeroth gert.liljeroth@malmo.se SF
 
-Utvecklargrupp:
+### Projektledare i kartverktyget: 
+* Ulf Minör ulf.minor@malmo.se SBK
+
+
+### Utvecklargrupp:
 * **Johan Lahti**  
 * Peter Ahlström 
 * Raymond Timlin 
 * Mozafar Veysipanah  
 
-Anvarig för Testning
+### Anvarig för Testning
 * **Peter Ahlström**
 
-Ansvarig för respektive förvaltnings webbkarta (administratör):
+### Ansvarig för respektive förvaltnings webbkarta (administratör):
 * Ulf Minör SBK 
 * Raymond Timlin Raymond.Timlin@malmo.se GK
 * Ann-Charlotte Malmros Ann-Charlotte.Malmros@malmo.se FK 
@@ -31,7 +34,6 @@ Ansvarig för respektive förvaltnings webbkarta (administratör):
 * Gert Liljeroth gert.liljeroth@malmo.se SF
 
  
-
 
 
 
