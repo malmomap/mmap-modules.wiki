@@ -13,7 +13,7 @@
 
 ***
 
-### Demos
+### Demos sveriga
 * <http://kartan.linkoping.se/>  
 * <http://karta.stenungsund.se/cbkort?>  
 * <http://karta.lidingo.se/cbkort?>  
@@ -25,10 +25,18 @@
 * <http://310sv.demo.spatialsuite.com/spatialmap>   
 
 
-### Link till Danska kommuner som använder SpatialMap
+### Danska kommuner som använder SpatialMap
 * <http://dk.nunagis.gl/>  
 * <http://kort.albertslund.dk/spatialmap?>  
 * <http://kort.ikast-brande.dk/spatialmap?> 
 * Alla kommuner -> <http://www.spatialsuite.dk/referencer.aspx>  
-* CKAN <http://data.kk.dk>  
+
+### CKAN
+* <http://data.kk.dk>  
+
+
+ ### Övrigt
+* <http://www.cartesia.se/produkter/spatial/csm/>
+* <http://spatialsuite.dk/>
+
 
