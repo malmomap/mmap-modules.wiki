@@ -7,6 +7,9 @@ Vi arbetar med Scrum som metodik för systemutveckling. I arbetet med Kartverkty
 
 ***
 
+[Product Backlog- Sprint (mMap)] (scrum_sprint.PNG)
+
+
 Vi går igenom "Användarfall 2015" och ser vilka av dessa som ska vidareutvecklas. Dessa kommer läggas i Product Backlog via "Användarfall - Utveckling i mmap".  Tillkommer nya användarfall läggs de i "Användarfall 2016-" som kommer läggas i product backlog efter det vi gått igenom "Användarfall 2015".
 
 Projektledare (Produktägare) prioriterar i vilken ordning de verktyg som finns i product backlog utvecklas. Utveckling kan ske av egna utvecklare eller konsult. De tickets (issues) som ska utvecklas av konsult läggs i "Beställningar Konsult" och de som egna utvecklare ska göra läggs i kommande "Sprint".  
