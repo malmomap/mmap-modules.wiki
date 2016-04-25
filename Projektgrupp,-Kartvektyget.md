@@ -5,6 +5,7 @@ Projektledare i kartverktyget:
 * Ulf Minör ulf.minor@malmo.se SBK
 
 Hela projektgruppen i kartverktyget: 
+* Ulf Minör ulf.minor@malmo.se SBK
 * Johan Lahti  johan.lahti@malmo.se SBK
 * Peter Ahlström Peter.Ahlstrom@malmo.se SBK
 * Raymond Timlin Raymond.Timlin@malmo.se GK
