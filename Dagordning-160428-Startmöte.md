@@ -1,5 +1,6 @@
 Preliminär dagordning
-* Utse sekreterare
+* Utse sekreterare  
+
 * Föregående protokoll
 * Arbetsverktyg, tidplan, utbildning, beställning
 
