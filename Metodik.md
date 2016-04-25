@@ -5,7 +5,6 @@ Vi arbetar med Scrum som metodik för systemutveckling. I arbetet med Kartverkty
 
 [Scrum på 5 minuter] (http://projektwebbar.lansstyrelsen.se/tillsynsutvecklingivast/SiteCollectionDocuments/M%C3%A5nadens%20goda%20exempel/Scrum%20p%C3%A5%20fem%20minuter.pdf)  
 
-***
 
 [Product Backlog- Sprint (mMap)] (http://kartor.malmo.se/mmap/bilder/scrum_sprint.PNG)
 
