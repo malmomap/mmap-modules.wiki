@@ -3,10 +3,10 @@
 * Projektledare för mMap: Christian Gullin christian.gullin@malmo.se SBK
 
   
-### Projektledare i kartverktyget: 
+### Projektledare, kartverktyget
 * Ulf Minör ulf.minor@malmo.se SBK
 
-### Projektgrupp, kartverktyget: 
+### Projektgrupp, kartverktyget
 * Johan Lahti  johan.lahti@malmo.se SBK
 * Peter Ahlström Peter.Ahlstrom@malmo.se SBK
 * Raymond Timlin Raymond.Timlin@malmo.se GK
@@ -16,7 +16,7 @@
 * Gert Liljeroth gert.liljeroth@malmo.se SF
 
 
-### Utvecklargrupp:
+### Utvecklargrupp
 * Johan Lahti (Ansvarig utveckling)
 * Peter Ahlström (Ansvarig testning)
 * Raymond Timlin 
