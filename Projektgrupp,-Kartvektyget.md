@@ -22,7 +22,7 @@
 * Raymond Timlin 
 * Mozafar Veysipanah  
 
-### Administratör och ansvarig för respektive förvaltnings webbkarta:
+### Administratör och ansvarig för respektive förvaltnings webbkartor i CSM:
 * Ulf Minör SBK 
 * Raymond Timlin GK
 * Ann-Charlotte Malmros FK 
