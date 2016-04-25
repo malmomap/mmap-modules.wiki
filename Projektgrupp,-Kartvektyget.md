@@ -23,7 +23,7 @@ Utvecklargrupp:
 Anvarig för Testning
 * **Peter Ahlström**
 
-Ansvarig för respektive förvaltnings webbkarta:
+Ansvarig för respektive förvaltnings webbkarta (administratör):
 * Ulf Minör SBK 
 * Raymond Timlin Raymond.Timlin@malmo.se GK
 * Ann-Charlotte Malmros Ann-Charlotte.Malmros@malmo.se FK 
