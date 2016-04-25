@@ -1,6 +1,6 @@
-**Kartverktyget är ett delprojekt i mMap. Mer information om mMap finns på:**
-<https://projektsmart.malmo.se/Views/ProjectPlace/Members/Main.aspx?ProjectID=28311948>  
-Projektledare för mMap: Christian Gullin christian.gullin@malmo.se SBK
+### Kartverktyget är ett delprojekt i mMap. Mer information om mMap finns på:
+* <https://projektsmart.malmo.se/Views/ProjectPlace/Members/Main.aspx?ProjectID=28311948>  
+* Projektledare för mMap: Christian Gullin christian.gullin@malmo.se SBK
 
   
 ### Projektledare i kartverktyget: 
