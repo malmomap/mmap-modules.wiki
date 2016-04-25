@@ -7,7 +7,7 @@ Vi arbetar med Scrum som metodik för systemutveckling. I arbetet med Kartverkty
 
 ***
 
-[Product Backlog- Sprint (mMap)] (http://kartor.malmo.se/mmap/bilder/gant_baskarta_160425.PNG/scrum_sprint.PNG)
+[Product Backlog- Sprint (mMap)] (http://kartor.malmo.se/mmap/bilder/scrum_sprint.PNG)
 
 
 Vi går igenom "Användarfall 2015" och ser vilka av dessa som ska vidareutvecklas. Dessa kommer läggas i Product Backlog via "Användarfall - Utveckling i mmap".  Tillkommer nya användarfall läggs de i "Användarfall 2016-" som kommer läggas i product backlog efter det vi gått igenom "Användarfall 2015".
