@@ -6,7 +6,7 @@ Förvaltningsspecifika webbkartor ska vara klara att användas i januari 2017. [
 
 Kartverktyget arbetar i två huvudsteg:  
 1. Ta fram en stabil, snygg lättanvänd **baskarta** (mars-september) [**Tidplan-baskarta**](http://kartor.malmo.se/mmap/bilder/gant_baskarta_160425.PNG)  
-2. Klona baskartan till 5 st förvaltningsspecifika webbkartor som vidareutvecklas. (september - januari 2017) Tidplan ej klar.
+2. Klona baskartan till 5 st förvaltningsspecifika webbkartor som vidareutvecklas. (september - januari 2017). Tidplan ej klar.
 
  
 
