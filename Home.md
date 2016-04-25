@@ -8,7 +8,7 @@ Nedan visas delprojekt Kartverktyget men [läs här] (https://projektsmart.malmo
 
 ##Kartverktyget
 
-###Tidplan och beskrivning
+###Tidplan och kort beskrivning
 * [Visa...] (https://github.com/malmomap/mmap-modules/wiki/Tidplan)  
 
 ### Möten
