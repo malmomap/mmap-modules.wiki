@@ -15,23 +15,14 @@
 
 ### Demos
 <http://kartan.linkoping.se/>
-
 <http://karta.stenungsund.se/cbkort?>
-
 <http://karta.lidingo.se/cbkort?>
-
 <http://kartor.kungalv.se/spatialmap?>
-
 <http://falkenberg.csm01.cartesia.se/cbkort?>
-
 <http://karta.molndal.se/spatialmap?>
-
 <http://karta.upplands-bro.se/spatialmap?>
-
 <http://310da.demo.spatialsuite.com/spatialmap?>
-
 <http://310sv.demo.spatialsuite.com/spatialmap>
-
 
 ### Link till Danska kommuner som använder SpatialMap
 <http://dk.nunagis.gl/>
