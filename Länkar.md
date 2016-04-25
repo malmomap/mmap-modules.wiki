@@ -21,8 +21,8 @@
 * <http://falkenberg.csm01.cartesia.se/cbkort?>  
 * <http://karta.molndal.se/spatialmap?>  
 * <http://karta.upplands-bro.se/spatialmap?>  
-* <http://310da.demo.spatialsuite.com/spatialmap?>  
-* <http://310sv.demo.spatialsuite.com/spatialmap>   
+* <http://311da.demo.spatialsuite.com/spatialmap?>  
+* <http://311sv.demo.spatialsuite.com/spatialmap>   
 
 
 ### Danska kommuner som använder SpatialMap
