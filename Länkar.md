@@ -14,6 +14,7 @@
 ***
 
 ### Demos Sverige
+* <http://csm.sokigo.se/spatialmap?>
 * <http://kartan.linkoping.se/>  
 * <http://karta.stenungsund.se/cbkort?>  
 * <http://karta.lidingo.se/cbkort?>  
