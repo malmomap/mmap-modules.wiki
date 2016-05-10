@@ -12,7 +12,7 @@ Nedan visas delprojekt Kartverktyget men [läs här] (https://projektsmart.malmo
 * [Visa...] (https://github.com/malmomap/mmap-modules/wiki/Tidplan)  
 
 ### Möten
-* 2016-04-28 kl 13.00-14.30 Startmöte, Rum 2025-SBK [Dagordning] (https://github.com/malmomap/mmap-modules/wiki/Dagordning-160428-Startm%C3%B6te)
+* 2016-04-28 kl 13.00-14.30 Startmöte, Rum 2025-SBK [Dagordning] (https://github.com/malmomap/mmap-modules/wiki/Dagordning-160428-Startm%C3%B6te) [Minnesanteckningar] (https://github.com/malmomap/mmap-modules/wiki/Minnesanteckningar-160428-Startm%C3%B6te)
 
 ###Projektgrupp
 * [Visa...] (https://github.com/malmomap/mmap-modules/wiki/Projektgrupp,-Kartvektyget)
