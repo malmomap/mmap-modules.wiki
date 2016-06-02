@@ -1,7 +1,6 @@
 ### mMap
 * [Ulfs CSM test] (http://mmaptest.sbkmalmo.local:8080/spatialmap?)
 * [GK:s lathundar] (https://komin.malmo.se/Forvaltningar/Gatukontoret/Stod--service-pa-gk/WebGIS.html)  
-***
 
 
 ### Malmö
