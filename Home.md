@@ -30,7 +30,7 @@ Nedan visas delprojekt Kartverktyget men [läs här] (https://projektsmart.malmo
 * [Webläsare (ej IE7,8)](http://www.malmo.se/wag)  
 
 ### Lathundar CSM 
-* Inköpta moduler: G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\CSM\Lathundar-inköpta moduler
+* SSM och CSM: G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\CSM\Lathundar-inköpta moduler
 * Egenutveckling Moduler, Tools: G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\CSM\Egenutveckling 
 
 
