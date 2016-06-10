@@ -25,6 +25,11 @@ Nedan visas delprojekt Kartverktyget men [läs här] (https://projektsmart.malmo
 ### Riktlinjer
 * [Webläsare (ej IE7,8)](http://www.malmo.se/wag)  
 
+### Lathundar CSM 
+* Inköpta moduler: G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\CSM\Lathundar-inköpta moduler
+* Egenutveckling Moduler, Tools: G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\CSM\Egenutveckling 
+
+
 ### Länkar
 * [Länksamling](https://github.com/malmomap/mmap-modules/wiki/L%C3%A4nkar)
 
