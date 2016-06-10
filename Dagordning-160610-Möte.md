@@ -13,7 +13,7 @@
 ### Kartverktyget:
 *	I Sommar, 
  *      Gå igenom Tickets i GitHub
- *	Sökning. Datakällor, CSM-verktyg. Anpassa utskrift o skala. SKIN.	
+ 	`Sökning. Datakällor, CSM-verktyg. Anpassa utskrift o skala. SKIN.`	
  *	Bygga basplattform med det som går att ändra/konfigurera by the box. Göra enklare Custom Modules and Tools  (där utbildning inte behövs). `G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\CSM\Lathundar Custom Modules and Tools`
  * Lathundar för CSM-administratörer
 	`G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\CSM\Lathundar-inköpta moduler` Ulf, Ray, Mozafar, xxx
