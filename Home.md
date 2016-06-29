@@ -33,7 +33,7 @@ Nedan visas delprojekt Kartverktyget men [läs här] (https://projektsmart.malmo
 ### Lathundar SSM/CSM 
 * SSM: Lathundar: G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\SSM\Lathundar
 * CSM: Lathundar inköpta moduler: G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\CSM\Lathundar-inköpta moduler
-* CSM: Dokumentation egenutveckling Moduler, Tools: G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\CSM\Egenutveckling 
+* CSM: Dokumentation egenutveckling Moduler, Tools: G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\CSM\Lathundar Custom Modules and Tools
 
 
 ### Länkar
