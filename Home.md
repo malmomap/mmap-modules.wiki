@@ -19,7 +19,8 @@ Nedan visas delprojekt Kartverktyget men [läs här] (https://projektsmart.malmo
   * Se även PPT på G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\Möten\20160428_Startmöte\projektstyrning_mm.ppt
 * 2016-05-13 kl 12.30 - 15.30. Gå igenom Användarfall 2015 på GITHUB. (GK)
 * 2016-06-10 kl 13.00 - 14.30.(Rum 2025) [Dagordning](https://github.com/malmomap/mmap-modules/wiki/Dagordning-160610-M%C3%B6te) [Minnesanteckningar] (https://github.com/malmomap/mmap-modules/wiki/Minnesanteckningar-160610-M%C3%B6te)
-* 2016-06-29 kl 13.00 - 14.00. Lägesrapport och information inför sommaren, rum 2025
+* 2016-06-29 kl 13.00 - 14.00. Lägesrapport och information inför sommaren, rum 2025  [Minnesanteckningar] (https://github.com/malmomap/mmap-modules/wiki/Minnesanteckningar-160629-M%C3%B6te)
+* 2016-08-16 kl 13.00 - 15.00.
 
 ###Projektgrupp
 * [Visa...] (https://github.com/malmomap/mmap-modules/wiki/Projektgrupp,-Kartvektyget)
