@@ -1,47 +1,51 @@
-Deltagare:
-ACM, Ulf, Johan, Peter,
-*Ulf sekreterare
-Gick igenom föregående protokoll.
+### Minnesanteckningar 
 
-Lägesrapport:
-3.11 installerad, även dev-versionen
-Ny server ej klar, visade skiss på ny server och befintliga servar
-Koordinator, Karl-Erik Palm
-Få en klon att testa på i augusti
-Direktupphandling
-Metadata ej installerad
+ * Deltagare: ACM, Ulf, Johan, Peter, Ray, Mozafar, Gert, Allan (deltog ej)
+ * Ulf sekreterare
 
-Lathundar, berättade var de finns.
+ * Gick igenom föregående protokoll.
 
-Påminde om var vi ska lägga lathundar:
-G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\CSM\Lathundar Custom Modules and Tools
-G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\CSM\Lathundar-inköpta moduler
+ * Lägesrapport:
+  * 3.11 installerad, även dev-versionen
+  * Ny server ej klar, visade skiss på ny server och befintliga servar (ipnr, portnr) 
+  * Koordinator, Karl-Erik Palm
+  * ACM får en klon att testa på i augusti
+  * Metadata ej installerad
 
-SSM-manual
-G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\SSM\Lathundar
+ * Lathundar, berättade var de finns.
 
-Namnkonventioner
-G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\CSM\Namnkonventioner
-Gå igenom denna: Förslag att _extern ändras till _ext, lägga till _dmz
+  * Påminde om var vi ska lägga lathundar:
+    * G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\CSM\Lathundar Custom Modules and Tools
+    * G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\CSM\Lathundar-inköpta moduler
+ 
+  * SSM-manual
+    * G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\SSM\Lathundar
 
-
-Vi hann inte visa (tar det på första mötet i höst) 
-http://311da.demo.spatialsuite.com/spatialmap?
-Triggers, postgis (Mozafar)
-Johans nya Skin
+ * Namnkonventioner
+  * Dokument finns på: G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\CSM\Namnkonventioner
+  * Gick igenom namnkonventioner: Förslag att _extern ändras till _ext, lägga till _dmz
 
 
-Genomgång av vad börjar vi med i höst?
-Lathundar till moduler i CSM och SSM : Ulf o Ray samordnar
+* Vi hann inte visa dessa punkter (tar det på första mötet i höst) 
+  * http://311da.demo.spatialsuite.com/spatialmap?
+  * Triggers, postgis (Mozafar)
+  * Johans nya Skin
 
-Sätta upp baskarta i CSM som sen klonas till var förvaltning:  Ulf
 
-Septima workshop (kolla även FME):  Ray
+* Genomgång av vad börjar vi med i höst?
+  * Lathundar till moduler i CSM och SSM : Ulf o Ray samordnar
 
-Utvecklargrupp 
-- börjar sina möten i höst och arbetar efter de förutsättningar som finns genom att ändra i befintliga moduler (custom) och enklare kodning.
-- blir på detta sätt mer bekanta med koden och förberedda inför kursen
-- arbetar med de tickets som är de tilldelade i GITHUB (prio1-basplattform):   Olika personer
-- arbeta gärna även med Utskriftsmallar  
+  * Sätta upp baskarta i CSM som sen klonas till var förvaltning:  Ulf
 
-Nästa möte  16 augusti kl 13-15.
+  * Septima workshop (kolla även FME):  Ray
+
+  * Utvecklargrupp 
+     * börjar sina möten i höst och arbetar efter de förutsättningar som finns genom att ändra i befintliga moduler (custom) och enklare kodning.
+     * blir på detta sätt mer bekanta med koden och förberedda inför kursen
+     * arbetar med de tickets som är de tilldelade i GITHUB (prio1-basplattform)
+     * arbeta gärna även med Utskriftsmallar  
+
+* Nästa möte  16 augusti kl 13-15.
+
+
+* Vid pennan Ulf
