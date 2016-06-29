@@ -45,7 +45,7 @@
      * arbetar med de tickets som är de tilldelade i GITHUB (prio1-basplattform)
      * arbeta gärna även med Utskriftsmallar  
 
-* Nästa möte  16 augusti kl 13-15.
+* Nästa möte  19 augusti kl 13-15. (ändrat pga att Allan inte kunde den 16/8)
 
 
 * Vid pennan Ulf
