@@ -31,10 +31,15 @@ Nedan visas delprojekt Kartverktyget men [läs här] (https://projektsmart.malmo
 ### Riktlinjer
 * [Webläsare (ej IE7,8)](http://www.malmo.se/wag)  
 
-### Lathundar SSM/CSM 
-* SSM: Lathundar: G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\SSM\Lathundar
-* CSM: Lathundar inköpta moduler: G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\CSM\Lathundar-inköpta moduler
-* CSM: Dokumentation egenutveckling Moduler, Tools: G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\CSM\Lathundar Custom Modules and Tools
+### Lathundar SSM/CSM mm
+
+* Sammanställning: G:\Projekt\mMap (annmal)\Övrigt\lathundar\Sammanställning_lathundar.xlsx
+
+* Administratörer: G:\Projekt\mMap (annmal)\Övrigt\lathundar\Administratörer\
+* Användare: G:\Projekt\mMap (annmal)\Övrigt\lathundar\Användare
+* Utvecklare: G:\Projekt\mMap (annmal)\Övrigt\lathundar\Utvecklare
+
+* Namnkonventioner: G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\CSM\Namnkonventioner
 
 
 ### Länkar
