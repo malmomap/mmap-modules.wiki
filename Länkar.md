@@ -39,4 +39,4 @@
 * <http://www.cartesia.se/produkter/spatial/csm/>
 * <http://spatialsuite.dk/>
 
-
+* <http://dataportalen.stockholm.se/dataportalen/>
