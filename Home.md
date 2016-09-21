@@ -41,6 +41,7 @@ Nedan visas delprojekt Kartverktyget men [läs här] (https://projektsmart.malmo
 
 * Namnkonventioner: G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\CSM\Namnkonventioner
 
+* [Installera lokala danska demositen på din dator] (https://github.com/malmomap/mmap-modules/wiki/Lokal-demosite-(Visa-i-webbl%C3%A4sare-och-se-p%C3%A5-i-SSM)) 
 
 ### Länkar
 * [Länksamling](https://github.com/malmomap/mmap-modules/wiki/L%C3%A4nkar)
