@@ -18,7 +18,7 @@ Mozafar och Johan tyckte att det vara en bra utbildning.
 
 **Utvecklingsgrupp**
 * Vi tittade i GitHuben och i Sprint 2. 
-Johan är iblandad i #68 Utred kodning, mappstruktur, testning m m som handlar om att göra en grundplatta för att sedan ha som grund till andra submiljöer. Just nu jobbas det på bl a en iFrame för metadata, en startruta samt en ny variant av adhoc-analys som passar oss bättre.
+Johan är iblandad i #68 Utred kodning, mappstruktur, testning m m som handlar om att göra en grundplatta för att sedan ha som grund till andra submiljöer. Just nu jobbas det på bl a en iFrame för metadata, en startruta samt lär av ny variant av adhoc-analys med kod från utbildningen.
 
 
 **Riktlinjer för utvecklare och administratörer**
