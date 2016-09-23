@@ -60,7 +60,7 @@ Vi tittade på en profil som heter Massiv i denna testsite – men vi tyckte int
 **Vad händer framåt**
  * Utvecklargruppen arbetar mycket vidare och träffas en gång i vecka....
 
-* Övrigt  
+**Övrigt**
  * Nästa möte
 Fredagen den 4 november kl 13 – 14.30 (kommentar, ändrat till 11 november)
 
