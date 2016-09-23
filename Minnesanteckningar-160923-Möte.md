@@ -1,6 +1,6 @@
 ### 2016-09-23  Minnesanteckningar Verktygsgruppen
 * Närvarande: Gert, Johan, Mozafar, Ulf, Ann-Charlotte, Jeanette
-* Frånvaro: Allan (förnder), Ray (sjuk)
+* Frånvaro: Allan (förhinder), Ray (sjuk)
 
 
 * Val av sekreterare, Ann-Charlotte M
