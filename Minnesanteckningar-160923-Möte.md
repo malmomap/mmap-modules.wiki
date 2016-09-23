@@ -36,7 +36,7 @@ Behöver dokumentera riktlinjer för både administratörer och utvecklare. Äga
 * Infoknappen är lite gammeldags, tyckte vi.
  * Niels höll med.
 
-* Postgis – kravet på VERSALER stämmer det?
+* Postgis – önskemål kunna använda tabeller med namn både i gemener och versaler iCSM.
  * Ska kollas upp...
 
 * EN nivå till i temaväljaren?
