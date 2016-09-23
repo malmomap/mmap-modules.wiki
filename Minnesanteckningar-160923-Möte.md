@@ -34,7 +34,7 @@ Behöver dokumentera riktlinjer för både administratörer och utvecklare. Äga
  * Svaret var positivt. Ulf har fått något att testa på.
 
 * Infoknappen är lite gammeldags, tyckte vi.
- * Niels höll med.
+ * Niels höll med. Kan bli utan infoknapp i någon kommande release.
 
 * Postgis – önskemål kunna använda tabeller med namn både i gemener och versaler iCSM.
  * Ska kollas upp...
