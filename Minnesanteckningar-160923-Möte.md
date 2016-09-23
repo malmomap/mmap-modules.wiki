@@ -11,16 +11,17 @@
 Föregående protokoll lades till handlingarna.
 
 
-* Utvecklarutbildning
-Mozaar, Johan, Ray och Ulf samt 3 från Sweco SWE och 3 från Sokigo. Niels Mörck från Sweco DK håll i kursen första dagen.
+**Utvecklarutbildning**
+* Mozaar, Johan, Ray och Ulf samt 3 från Sweco SWE och 3 från Sokigo. Niels Mörck från Sweco DK håll i kursen första dagen.
 Mozafar och Johan tyckte att det vara en bra utbildning. 
  
 
-* Utvecklingsgrupp
-Vi tittade i GitHuben och i Sprint 2. 
+**Utvecklingsgrupp**
+* Vi tittade i GitHuben och i Sprint 2. 
 Johan är iblandad i #68 Utred kodning, mappstruktur, testning m m som handlar om att göra en grundplatta för att sedan ha som grund till andra submiljöer. Just nu jobbas det på bl a en iFrame för metadata, en startruta samt en ny variant av adhoc-analys som passar oss bättre.
 
 
+**Riktlinjer för utvecklare och administratörer**
 * Björn Nilsson – strategi utveckling versionering-github-kloner-förvaltning. 
 Behöver dokumentera riktlinjer för både administratörer och utvecklare. Ägande till koden. Hur hanterar vi versioner samt vilken är aktuell version. Hur uppgradera servrar utan avbrott. M m, m m Detta arbete är beställt av Björn på Sweco SWE, tid uppskattad till ca 3 tim (+ 2 timmar för startmöte)
 
@@ -48,9 +49,8 @@ att först titta i 3.12.
 * #36 Fastighetsgränslinjehistorik behandla av Björn Nilsson med Ann-Charlotte som kravställare.
 * #46, #35 #19 Platsrapport/Blixten. Ann-Charlotte och Ulf försöker samordna kravspecifikationen kring detta verktyg.
 
-
-**Kolla demosite - temaväljaren**
-* Ulf har fått tillgång till Sweco DKs demosite  http://311da.demo.spatialsuite.com/spatialmap? 
+**Spatial Suite Demosite på egna datorn**
+* Kolla demosite - temaväljaren. Ulf har fått tillgång till Sweco DKs demosite  http://311da.demo.spatialsuite.com/spatialmap?  Går att öppna i SSM och se hur saker är gjorda.
 Vi tittade på en profil som heter Massiv i denna testsite – men vi tyckte inte riktigt om den eftersom vi vill att "lager-bild" och symbologi ska vara den samma samt att legendbilden inte ta så stor plats. 
 !!  Vi får hjälpas åt att hitta bra exempel på lagerväljare/-presentation till nästa möte.
  
