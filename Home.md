@@ -31,7 +31,8 @@ Nedan visas delprojekt Kartverktyget men [läs här] (https://projektsmart.malmo
 * [Läs mer...] (https://github.com/malmomap/mmap-modules/wiki/Metodik)
 
 ### Riktlinjer
-* [Webläsare (ej IE7,8)](http://www.malmo.se/wag)  
+* [malmo.se/wag](http://www.malmo.se/wag)  
+* Webbläsare och enheter vi testar för
 
 ### Lathundar SSM/CSM mm
 
