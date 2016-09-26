@@ -20,6 +20,8 @@ I readme.txt modulen ”minimap2” 3.11 står det
 - IE9, IE10, IE11
 - Nexus 7 (2013) Android tablet with Chrome browser
 - IPad tablet
+- Edge i version 3.12 (se fråga)
+- Safari i version 3.12 (se fråga)
 
 
 Fråga: Testas ”minimap2” inte för Safari? Testas den inte för Mac? Testas den inte för EDGE? 
