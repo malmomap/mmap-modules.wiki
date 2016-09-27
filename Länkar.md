@@ -35,6 +35,7 @@
 * <http://data.kk.dk>  
 
 ### SEPTIMA
+* <https://github.com/Septima/spatialsuite-s4/wiki> 
 * <http://v391.sps-demo.septima.dk/spatialmap> 
 
 
