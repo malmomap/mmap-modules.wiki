@@ -34,6 +34,11 @@
 ### CKAN
 * <http://data.kk.dk>  
 
+### SEPTIMA
+* <http://v391.sps-demo.septima.dk/spatialmap> 
+
+
+
 
 ### Övrigt
 * <http://www.cartesia.se/produkter/spatial/csm/>
