@@ -64,3 +64,57 @@ Vi tittade på en profil som heter Massiv i denna testsite – men vi tyckte int
  * Nästa möte
 Fredagen den 4 november kl 13 – 14.30 (kommentar, ändrat till 11 november)
 
+
+
+***
+
+**Bilaga **
+
+**Dessa riktlinjer fick Björn till punkten **Riktlinjer för utvecklare och administratörer****
+
+Modul/tool utveckling i CSM.
+
+Vi behöver:
+Regler och riktlinjer för utvecklare (interna som externa). Behöver få detta dokumenterat.
+Viktigt att riktlinjer fungerar att överlämna när projeket överlämnas till förvaltargrupp.
+
+Några punkter att ha med:
+
+Vilka webläsare och enheter ska utveckling testas för. 
+-Hela paketet
+
+-Modul Minimap
+
+-Modul Mobile? (den har vi inte)
+
+Var och hur dokumenterar utvecklare sin modul (readme.txt?)
+
+5 förvaltningar (kan bli fler). Ska ha varsin site (klon). (De får en startsite att börja med, grundplattform).
+
+Behövs en site för utvecklare?
+
+Vi ska ha stagingmiljö på var förvaltning.
+
+Hur lägger vi in nya moduler/tools i förvaltningarnas respektive siter.
+
+mMap ska äga koden.
+Licens AGPLv3.
+
+Hur minifiera kod. (behövs detta i CSM?)
+
+Utveckling av egen kod görs i Github.
+Hur hanterar vi versionshantering av moduler/tools i GITHUB.
+
+Görs modieringar av befintliga moduler får kod till dem inte ligga öppet för vem som helst? (Sweco DK äger väl den koden?). Var ska den koden ligga?
+
+Riktlinjer för att få konfigurerbara/generella moduler.
+
+Finns det saker i malmo.se/wag vi måste förhålla oss till?
+
+Hur håller vi reda på nya och gamla versioner av kod och moduler och vilka de olika siterna använder?
+
+Hur ska en ny eller modifierad modul/tool testas så den är stabil och klarar alla enheter och webläsare.
+
+Hur ska en ny eller modifierad modul/tool acceptanstestas? Dvs att den utför den uppgift den är avsedd att göra.
+
+
