@@ -4,7 +4,9 @@ Information från Niels Mörck (september 2016)
 -       IE11, Edge 
 -       Nyeste Chrome browser på Windows
 -       Nyeste FireFox browser på Windows
--       Nyeste Safari browser på Windows
+-       Nyeste Safari browser på Windows 
+-       (mMap ska även testa på Mac-Safari och Mac-Chrome och IPAD, Ulfs tillägg)
+
 
 Fråga: Testar ni inte hela 3.11 för någon läsplatta eller några mobiler? Är det bara Safari som testas på Mac?
 
