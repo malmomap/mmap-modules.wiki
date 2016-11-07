@@ -1,6 +1,6 @@
 ### Scrum alá mMap
 
-Vi arbetar med Scrum som metodik för systemutveckling. I arbetet med Kartverktyget använder vi grunderna i Scrum men anpassar den för vårt arbete.  
+Vi arbetar med Scrum som metodik för systemutveckling. I arbetet med Kartverktyget använder vi grunderna i Scrum men anpassar den för vårt arbete.   Detta kräver att projektmedlemmar får tilldelat tid till detta. 
 
 
 [Scrum på 5 minuter] (http://projektwebbar.lansstyrelsen.se/tillsynsutvecklingivast/SiteCollectionDocuments/M%C3%A5nadens%20goda%20exempel/Scrum%20p%C3%A5%20fem%20minuter.pdf)  
