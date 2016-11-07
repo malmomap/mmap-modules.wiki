@@ -18,7 +18,7 @@
 
 ### Utvecklargrupp
 * Johan Lahti (Ansvarig utveckling)
-* Peter Ahlström (Ansvarig testning)
+* Peter Ahlström (Ansvarig testning) Föräldraledig
 * Raymond Timlin (Ansvarig sökfunktion)
 * Mozafar Veysipanah  
 
