@@ -12,6 +12,9 @@
 
 ***
 
+### 3.12
+* <http://test.spatialsuite.dk/spatialmap>
+
 ### Demos Sverige
 * <http://csm.sokigo.se/spatialmap?>
 * <http://kartan.linkoping.se/>  
