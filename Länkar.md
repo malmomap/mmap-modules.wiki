@@ -13,7 +13,7 @@
 ***
 
 ### 3.12
-* <http://test.spatialsuite.dk/spatialmap>
+* <http://312da.demo.spatialsuite.com/spatialmap?>
 
 ### Demos Sverige
 * <http://csm.sokigo.se/spatialmap?>
