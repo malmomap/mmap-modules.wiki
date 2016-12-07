@@ -22,10 +22,8 @@ Nedan visas delprojekt Kartverktyget men [läs här] (https://projektsmart.malmo
 * 2016-06-29 kl 13.00 - 14.00. Lägesrapport och information inför sommaren, rum 2025  [Minnesanteckningar] (https://github.com/malmomap/mmap-modules/wiki/Minnesanteckningar-160629-M%C3%B6te)
 * 2016-08-19 kl 13.00 - 15.00. Lägesrapport och information inför hösten, rum 2025 [Minnesanteckningar](https://github.com/malmomap/mmap-modules/wiki/Minnesanteckningar-160819-M%C3%B6te)
 * 2016-09-23 kl 13.00 - 15.00. Möte, rum 3008 [Minnesanteckningar](https://github.com/malmomap/mmap-modules/wiki/Minnesanteckningar-160923-M%C3%B6te)
-
 * 2016-11-11 kl 13.00 - 15.00. Möte, rum 3008 [Minnesanteckningar](https://github.com/malmomap/mmap-modules/wiki/Minnesanteckningar-161111-M%C3%B6te)
-
-* 2016-12-02 kl 13.00 - 15.00. Möte, rum 2025[Minnesanteckningar](https://github.com/malmomap/mmap-modules/wiki/Minnesanteckning-2016-12-02)
+* 2016-12-02 kl 13.00 - 15.00. Möte, rum 2025 [Minnesanteckningar](https://github.com/malmomap/mmap-modules/wiki/Minnesanteckning-2016-12-02)
 
 
 ###Projektgrupp
