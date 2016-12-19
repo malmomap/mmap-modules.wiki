@@ -40,11 +40,6 @@ Nedan visas delprojekt Kartverktyget men [läs här] (https://projektsmart.malmo
 
 * Sammanställning: G:\Projekt\mMap (annmal)\Övrigt\lathundar\Sammanställning_lathundar.xlsx
 
-* Administratörer: G:\Projekt\mMap (annmal)\Övrigt\lathundar\Administratörer\
-* Användare: G:\Projekt\mMap (annmal)\Övrigt\lathundar\Användare
-* Utvecklare: G:\Projekt\mMap (annmal)\Övrigt\lathundar\Utvecklare
-
-* Namnkonventioner: G:\Projekt\mMap (annmal)\Delprojekt Kartverktyget\CSM\Namnkonventioner
 
 * [Installera lokala danska demositen på din dator] (https://github.com/malmomap/mmap-modules/wiki/Lokal-demosite-(Visa-i-webbl%C3%A4sare-och-se-p%C3%A5-i-SSM)) 
 
