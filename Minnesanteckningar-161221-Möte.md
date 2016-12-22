@@ -1,4 +1,9 @@
-Minnesanteckningar 21/12 2016
+### # Minnesanteckningar 21/12 2016
+  Närvarande, Ulf,Marie, Ger, Ann-Charlotte, Jeanette
+
+  Ej närvaro: Ray, Mozafar, Lotten
+
+
  * Genomgång av begrepp och funktion av kartverktyget gjorde för MA, som är ny i gruppen.
  *  SF behöver få fram materialet (data) i läsbarform för CSM. GK ska hjälpa SF med detta efter årsskiftet. 
  * Utbildning i CSM och SSM för administratörer är önskvärt av samtliga. 
