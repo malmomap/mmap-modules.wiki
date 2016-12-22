@@ -24,7 +24,7 @@ Nedan visas delprojekt Kartverktyget men [läs här] (https://projektsmart.malmo
 * 2016-09-23 kl 13.00 - 15.00. Möte, rum 3008 [Minnesanteckningar](https://github.com/malmomap/mmap-modules/wiki/Minnesanteckningar-160923-M%C3%B6te)
 * 2016-11-11 kl 13.00 - 15.00. Möte, rum 3008 [Minnesanteckningar](https://github.com/malmomap/mmap-modules/wiki/Minnesanteckningar-161111-M%C3%B6te)
 * 2016-12-02 kl 13.00 - 15.00. Möte, rum 2025 [Minnesanteckningar](https://github.com/malmomap/mmap-modules/wiki/Minnesanteckning-2016-12-02)
-
+* 2016-12-21 kl 13.00 - 15.00. Möte, rum 2025 [Minnesanteckningar](https://github.com/malmomap/mmap-modules/wiki/Minnesanteckningar-161221-M%C3%B6te)
 
 ###Projektgrupp
 * [Visa...] (https://github.com/malmomap/mmap-modules/wiki/Projektgrupp,-Kartvektyget)
