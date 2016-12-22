@@ -1,5 +1,5 @@
 ### # Minnesanteckningar 21/12 2016
-  Närvarande, Ulf, Marie, GerT, Ann-Charlotte, Jeanette
+  Närvarande, Ulf, Marie, Gert, Ann-Charlotte, Jeanette
 
   Ej närvaro: Ray, Mozafar, Lotten, Allan
 
