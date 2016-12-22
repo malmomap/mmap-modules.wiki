@@ -1,7 +1,7 @@
 ### # Minnesanteckningar 21/12 2016
-  Närvarande, Ulf,Marie, Ger, Ann-Charlotte, Jeanette
+  Närvarande, Ulf, Marie, GerT, Ann-Charlotte, Jeanette
 
-  Ej närvaro: Ray, Mozafar, Lotten
+  Ej närvaro: Ray, Mozafar, Lotten, Allan
 
 
  * Genomgång av begrepp och funktion av kartverktyget gjorde för MA, som är ny i gruppen.
